@@ -1,0 +1,15 @@
+export const business = {
+  name: "Nova Spa",
+  shortName: "Nova Spa",
+  tagline: "Restore your body.",
+  city: "Johar Town",
+  cityLong: "Johar Town, Lahore",
+  address: "2nd Floor, 14, near G1 Market, Block G Phase 1, Johar Town, Lahore",
+  phone: "0320 7386524",
+  phoneIntl: "923207386524",
+  rating: 5,
+  reviewCount: 10,
+  placeId: "ChIJ65RUqhYBGTkR_CQ24LL-igA",
+  hoursSummary: "Open daily · By appointment",
+  googleMapsQuery: "Nova Spa Johar Town Lahore",
+};
